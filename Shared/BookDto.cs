@@ -6,11 +6,12 @@ using System.Threading.Tasks;
 
 namespace Shared
 {
-    internal class BookDto
+    public class BookDto
     {
-        public string? Title { get; set; }
-        public int? AuthorId { get; set; }
-        public int? GenreId { get; set; }
-        public double? Rating { get; set; }
+        public required string Title { get; set; }
+        public int AuthorId { get; set; }
+        public int GenreId { get; set; }
+        public required DateTime PublicationDate { get; set; }
+        public required double Rating { get; set; }
     }
 }

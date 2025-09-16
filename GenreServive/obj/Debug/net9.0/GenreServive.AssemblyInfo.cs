@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GenreServive")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4c16c7d43eb419f9d482cded6ab691718ca614f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38081ba13370973ae8a3fede9d34a736cf7da4b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("GenreServive")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GenreServive")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
