@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookService", "BookService\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthorService", "AuthorService\AuthorService.csproj", "{90CE6480-8A7C-4D63-B082-83C482929A12}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenreServive", "GenreServive\GenreServive.csproj", "{C998A674-B68D-427B-A998-3846670B6189}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenreService", "GenreService\GenreService.csproj", "{C998A674-B68D-427B-A998-3846670B6189}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gateway", "Gateway\Gateway.csproj", "{061B4730-D6DC-43C7-8E9A-5416974858B3}"
 EndProject
@@ -86,5 +86,8 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1610169B-173B-40FE-A92C-9C05E683EB9A}
 	EndGlobalSection
 EndGlobal

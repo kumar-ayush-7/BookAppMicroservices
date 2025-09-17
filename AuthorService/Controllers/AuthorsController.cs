@@ -11,7 +11,6 @@ namespace AuthorService.Controllers
     public class AuthorsController : ControllerBase
     {
         private readonly AuthorContext _context;
-
         public AuthorsController(AuthorContext context)
         {
             _context = context;

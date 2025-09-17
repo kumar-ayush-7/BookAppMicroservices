@@ -9,3 +9,4 @@ E:\projects\BookAppMicroservices\Shared\obj\Debug\net9.0\Shared.dll
 E:\projects\BookAppMicroservices\Shared\obj\Debug\net9.0\refint\Shared.dll
 E:\projects\BookAppMicroservices\Shared\obj\Debug\net9.0\Shared.pdb
 E:\projects\BookAppMicroservices\Shared\obj\Debug\net9.0\ref\Shared.dll
+E:\projects\BookAppMicroservices\Shared\obj\Debug\net9.0\Shared.sourcelink.json

@@ -11,10 +11,10 @@ namespace BookService.Controllers
     public class BooksController : ControllerBase
     {
         private readonly BookContext _context;
-        private readonly HttpClient _httpClient;
+        private readonly IHttpClientFactory _httpClient;
         private readonly IConfiguration _configuration;
 
-        public BooksController(BookContext context, HttpClient client, IConfiguration configuration)
+        public BooksController(BookContext context, IHttpClientFactory client, IConfiguration configuration)
         {
             _context = context;
             _httpClient = client;
@@ -26,12 +26,12 @@ namespace BookService.Controllers
             var books = await _context.Books.ToListAsync();
             return Ok(books);
         }
-        [HttpGet("{id}")]
-        public async Task<IActionResult> GetBooksById(int id)
-        {
-            var book = await _context.Books.FindAsync(id);
-            return book is Book ? Ok(book) : NotFound();
-        }
+        //[HttpGet("{id}")]
+        //public async Task<IActionResult> GetBooksById(int id)
+        //{
+        //    var book = await _context.Books.FindAsync(id);
+        //    return book is Book ? Ok(book) : NotFound();
+        //}
 
         [HttpPost]
         public async Task<IActionResult> CreateBook(BookDto book)
@@ -77,20 +77,23 @@ namespace BookService.Controllers
             return NoContent();
         }
 
-        [HttpGet]
+        [HttpGet("{id}")]
 
-        public async Task<IActionResult> GetBookDetailsById(int bookId)
+        public async Task<IActionResult> GetBookDetailsById(int id)
         {
-            var book = await _context.Books.FindAsync(bookId);
+            var book = await _context.Books.FindAsync(id);
             if(book == null)
             {
                 return NotFound();
             }
-            var author = await _httpClient.GetFromJsonAsync<AuthorDto>($"{_configuration["ServiceUrls:AuthorService"]}/{book.AuthorId}");
-            var genre = await _httpClient.GetFromJsonAsync<GenreDto>($"{_configuration["ServiceUrls:GenreService"]}/{book.GenreId}");
+            var item = $"{_configuration["ServiceUrls:AuthorService"]}/{book.AuthorId}";
+            var client = _httpClient.CreateClient();
+            var author = await client.GetFromJsonAsync<AuthorDto>($"{_configuration["ServiceUrls:AuthorService"]}/{book.AuthorId}");
+            var genre = await client.GetFromJsonAsync<GenreDto>($"{_configuration["ServiceUrls:GenreService"]}/{book.GenreId}");
 
             return Ok(new BookDetailsDto()
             {
+                Id = book.Id,
                 Title = book.Title,
                 AuthorName = author.Name,
                 GenreName = genre.Name,

@@ -41,3 +41,5 @@ E:\projects\BookAppMicroservices\Gateway\obj\Debug\net9.0\refint\Gateway.dll
 E:\projects\BookAppMicroservices\Gateway\obj\Debug\net9.0\Gateway.pdb
 E:\projects\BookAppMicroservices\Gateway\obj\Debug\net9.0\Gateway.genruntimeconfig.cache
 E:\projects\BookAppMicroservices\Gateway\obj\Debug\net9.0\ref\Gateway.dll
+E:\projects\BookAppMicroservices\Gateway\obj\Debug\net9.0\Gateway.sourcelink.json
+E:\projects\BookAppMicroservices\Gateway\bin\Debug\net9.0\ocelot.json

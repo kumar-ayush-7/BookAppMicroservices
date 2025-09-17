@@ -165,3 +165,5 @@ E:\projects\BookAppMicroservices\AuthorService\bin\Debug\net9.0\runtimes\win\lib
 E:\projects\BookAppMicroservices\AuthorService\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
 E:\projects\BookAppMicroservices\AuthorService\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 E:\projects\BookAppMicroservices\AuthorService\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\projects\BookAppMicroservices\AuthorService\obj\Debug\net9.0\AuthorService.sourcelink.json
+E:\projects\BookAppMicroservices\AuthorService\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

@@ -7,64 +7,16 @@
       "RelativeMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|solutionrelative:bookservice\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|e:\\projects\\bookappmicroservices\\bookservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|solutionrelative:bookservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|e:\\projects\\bookappmicroservices\\gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|solutionrelative:gateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|e:\\projects\\bookappmicroservices\\shared\\bookdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|solutionrelative:shared\\bookdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|e:\\projects\\bookappmicroservices\\gateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|solutionrelative:gateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|e:\\projects\\bookappmicroservices\\bookservice\\bookservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|solutionrelative:bookservice\\bookservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|e:\\projects\\bookappmicroservices\\authorservice\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|solutionrelative:authorservice\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|e:\\projects\\bookappmicroservices\\shared\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|solutionrelative:shared\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|e:\\projects\\bookappmicroservices\\shared\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|solutionrelative:shared\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|e:\\projects\\bookappmicroservices\\bookservice\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|solutionrelative:bookservice\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|e:\\projects\\bookappmicroservices\\authorservice\\data\\authorcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|solutionrelative:authorservice\\data\\authorcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|e:\\projects\\bookappmicroservices\\authorservice\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90CE6480-8A7C-4D63-B082-83C482929A12}|AuthorService\\AuthorService.csproj|solutionrelative:authorservice\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|e:\\projects\\bookappmicroservices\\genreservive\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|solutionrelative:genreservive\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|e:\\projects\\bookappmicroservices\\genreservive\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|solutionrelative:genreservive\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|e:\\projects\\bookappmicroservices\\shared\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66483CC2-113B-4187-904D-5009B9AE3FBC}|Shared\\Shared.csproj|solutionrelative:shared\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|e:\\projects\\bookappmicroservices\\genreservive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|solutionrelative:genreservive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|e:\\projects\\bookappmicroservices\\bookservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AE839933-16C2-4F78-BA3A-A00E0F25301E}|BookService\\BookService.csproj|solutionrelative:bookservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|e:\\projects\\bookappmicroservices\\genreservive\\data\\genrecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C998A674-B68D-427B-A998-3846670B6189}|GenreServive\\GenreServive.csproj|solutionrelative:genreservive\\data\\genrecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|e:\\projects\\bookappmicroservices\\gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{061B4730-D6DC-43C7-8E9A-5416974858B3}|Gateway\\Gateway.csproj|solutionrelative:gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,48 +26,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\BookService\\appsettings.json",
-              "RelativeDocumentMoniker": "BookService\\appsettings.json",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\BookService\\appsettings.json",
-              "RelativeToolTip": "BookService\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-16T21:34:03.441Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BookService",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\BookService\\BookService.csproj",
-              "RelativeDocumentMoniker": "BookService\\BookService.csproj",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\BookService\\BookService.csproj",
-              "RelativeToolTip": "BookService\\BookService.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-16T21:33:58.47Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BookDetailsDto.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Shared\\BookDetailsDto.cs",
-              "RelativeDocumentMoniker": "Shared\\BookDetailsDto.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\Shared\\BookDetailsDto.cs",
-              "RelativeToolTip": "Shared\\BookDetailsDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T21:25:34.811Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -124,165 +36,49 @@
               "RelativeDocumentMoniker": "BookService\\Controllers\\BooksController.cs",
               "ToolTip": "E:\\projects\\BookAppMicroservices\\BookService\\Controllers\\BooksController.cs",
               "RelativeToolTip": "BookService\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAAAFkAAACFAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwF0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T21:02:24.105Z",
+              "WhenOpened": "2025-09-17T21:13:49.938Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthorContext.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\AuthorService\\Data\\AuthorContext.cs",
-              "RelativeDocumentMoniker": "AuthorService\\Data\\AuthorContext.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\AuthorService\\Data\\AuthorContext.cs",
-              "RelativeToolTip": "AuthorService\\Data\\AuthorContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T20:28:25.947Z",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Gateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Gateway\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\projects\\BookAppMicroservices\\Gateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Gateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T21:07:25.122Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthorsController.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\AuthorService\\Controllers\\AuthorsController.cs",
-              "RelativeDocumentMoniker": "AuthorService\\Controllers\\AuthorsController.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\AuthorService\\Controllers\\AuthorsController.cs",
-              "RelativeToolTip": "AuthorService\\Controllers\\AuthorsController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAkwBkAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T20:02:12.871Z",
+              "DocumentIndex": 1,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Gateway\\ocelot.json",
+              "RelativeDocumentMoniker": "Gateway\\ocelot.json",
+              "ToolTip": "E:\\projects\\BookAppMicroservices\\Gateway\\ocelot.json",
+              "RelativeToolTip": "Gateway\\ocelot.json",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T21:06:31.61Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AuthorDto.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Shared\\AuthorDto.cs",
-              "RelativeDocumentMoniker": "Shared\\AuthorDto.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\Shared\\AuthorDto.cs",
-              "RelativeToolTip": "Shared\\AuthorDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:57:57.86Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BookDto.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Shared\\BookDto.cs",
-              "RelativeDocumentMoniker": "Shared\\BookDto.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\Shared\\BookDto.cs",
-              "RelativeToolTip": "Shared\\BookDto.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAwAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:42:58.897Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Book.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\BookService\\Models\\Book.cs",
-              "RelativeDocumentMoniker": "BookService\\Models\\Book.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\BookService\\Models\\Book.cs",
-              "RelativeToolTip": "BookService\\Models\\Book.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:55:20.254Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Author.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\AuthorService\\Models\\Author.cs",
-              "RelativeDocumentMoniker": "AuthorService\\Models\\Author.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\AuthorService\\Models\\Author.cs",
-              "RelativeToolTip": "AuthorService\\Models\\Author.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:58:20.725Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "GenreDto.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Shared\\GenreDto.cs",
-              "RelativeDocumentMoniker": "Shared\\GenreDto.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\Shared\\GenreDto.cs",
-              "RelativeToolTip": "Shared\\GenreDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:44:13.59Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "GenresController.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\GenreServive\\Controllers\\GenresController.cs",
-              "RelativeDocumentMoniker": "GenreServive\\Controllers\\GenresController.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\GenreServive\\Controllers\\GenresController.cs",
-              "RelativeToolTip": "GenreServive\\Controllers\\GenresController.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAuwCcAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:24:47.515Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\BookService\\Program.cs",
-              "RelativeDocumentMoniker": "BookService\\Program.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\BookService\\Program.cs",
-              "RelativeToolTip": "BookService\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\Gateway\\Program.cs",
+              "RelativeDocumentMoniker": "Gateway\\Program.cs",
+              "ToolTip": "E:\\projects\\BookAppMicroservices\\Gateway\\Program.cs",
+              "RelativeToolTip": "Gateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:26:29.9Z",
+              "WhenOpened": "2025-09-17T21:06:29.293Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\GenreServive\\Program.cs",
-              "RelativeDocumentMoniker": "GenreServive\\Program.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\GenreServive\\Program.cs",
-              "RelativeToolTip": "GenreServive\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAACIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:25:02.559Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Genre.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\GenreServive\\Models\\Genre.cs",
-              "RelativeDocumentMoniker": "GenreServive\\Models\\Genre.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\GenreServive\\Models\\Genre.cs",
-              "RelativeToolTip": "GenreServive\\Models\\Genre.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:20:49.096Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "GenreContext.cs",
-              "DocumentMoniker": "E:\\projects\\BookAppMicroservices\\GenreServive\\Data\\GenreContext.cs",
-              "RelativeDocumentMoniker": "GenreServive\\Data\\GenreContext.cs",
-              "ToolTip": "E:\\projects\\BookAppMicroservices\\GenreServive\\Data\\GenreContext.cs",
-              "RelativeToolTip": "GenreServive\\Data\\GenreContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T19:22:53.472Z"
             }
           ]
         }
